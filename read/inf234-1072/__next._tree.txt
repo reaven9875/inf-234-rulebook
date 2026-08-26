@@ -1,2 +1,2 @@
-:HL["/inf-234-rulebook/_next/static/chunks/44ut3jmavisfl.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"read","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"inf234-1072","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"pKKj8aSW-1pP7vBzxgz9r"}
+:HL["/inf-234-rulebook/_next/static/chunks/1z89mfbnyqt1f.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"read","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"inf234-1072","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"jv4pCDUGN5fj4WFo0P4Kh"}
